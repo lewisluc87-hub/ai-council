@@ -190,7 +190,7 @@ def save_session(question: str, context: str, memos: dict, challenges: dict, syn
     lines.append(f"\n## Decision\n**Recommendation:** {decision.get('recommendation', '')}")
     lines.append(f"\n**Confidence:** {decision.get('confidence', '')} — {decision.get('confidence_reason', '')}")
     lines.append(f"\n**Next action:** {decision.get('next_action', '')}")
-    filename.write_text("\n".join(lines))
+    filename.write_text("\n".join(lines), encoding="utf-8")
     return filename
 
 
