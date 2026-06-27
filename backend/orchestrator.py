@@ -128,7 +128,7 @@ def step_synthesis(memos: dict, challenges: dict, intake: dict) -> dict:
     )
     system = load_prompt("moderator")
     user = f"ROLE 2 — SYNTHESIS\n\nOriginal question: {intake.get('reframed_question', '')}\n\n{all_content}"
-    response = call_claude(system, user, max_tokens=600)
+    response = call_claude(system, user, max_tokens=1200)
     result = parse_json_response(response)
     color = AGENT_COLORS["moderator"]
     print(f"\n{color}{BOLD}[ MODERATOR — SYNTHESIS ]{RESET}")

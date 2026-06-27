@@ -9,7 +9,7 @@ Usage:
 
 import sys
 import argparse
-from backend.orchestrator import run_council
+from orchestrator import run_council
 
 
 def main():
