@@ -28,7 +28,7 @@ A multi-agent decision framework powered by Claude. Bring any business decision 
 
 ```bash
 # Clone the repo
-git clone https://github.com/yourusername/ai-council
+git clone https://github.com/lewisluc87-hub/ai-council
 cd ai-council
 
 # Install dependencies
